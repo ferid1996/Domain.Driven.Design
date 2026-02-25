@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using MediatR;
+
+namespace Ecommerce.Application.Common.Products
+{
+    public record CreateProductCommand(string Name, decimal Price) : IRequest<Guid>;
+}
